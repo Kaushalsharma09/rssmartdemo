@@ -1,0 +1,5 @@
+[13-Jul-2024 09:39:35 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home4/mrspdeve/public_html/rssmarthut/extra/getLedStatus.php on line 8
+[13-Jul-2024 09:45:02 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home4/mrspdeve/public_html/rssmarthut/extra/getLedStatus.php on line 8
+[13-Jul-2024 09:45:05 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home4/mrspdeve/public_html/rssmarthut/extra/getLedStatus.php on line 8
+[13-Jul-2024 09:51:16 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home4/mrspdeve/public_html/rssmarthut/extra/index.php on line 8
+[13-Jul-2024 09:51:18 America/Boise] PHP Warning:  mysqli::__construct(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home4/mrspdeve/public_html/rssmarthut/extra/index.php on line 8

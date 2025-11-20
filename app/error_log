@@ -1,0 +1,296 @@
+[02-Jun-2024 06:19:22 America/Boise] Error: Duplicate entry 'ITMU' for key 'PRIMARY'
+[02-Jun-2024 06:19:22 America/Boise] Error: Duplicate entry 'ITMU' for key 'PRIMARY'
+[02-Jun-2024 06:19:22 America/Boise] Error: Duplicate entry 'ITMU' for key 'PRIMARY'
+[02-Jun-2024 06:19:22 America/Boise] Error: Duplicate entry 'ITMU' for key 'PRIMARY'
+[02-Jun-2024 06:19:22 America/Boise] Error: Duplicate entry 'ITMU' for key 'PRIMARY'
+[06-Jun-2024 06:51:58 America/Boise] Error: Duplicate entry 'abhinav' for key 'PRIMARY'
+[28-Jun-2024 06:04:42 America/Boise] PHP Parse error:  syntax error, unexpected ']', expecting '-' or identifier (T_STRING) or variable (T_VARIABLE) or number (T_NUM_STRING) in /home4/mrspdeve/public_html/rssmarthut/app/f.php on line 28
+[28-Jun-2024 11:09:16 America/Boise] PHP Parse error:  syntax error, unexpected ']', expecting '-' or identifier (T_STRING) or variable (T_VARIABLE) or number (T_NUM_STRING) in /home4/mrspdeve/public_html/rssmarthut/app/f.php on line 28
+[29-Jun-2024 21:15:36 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=03:41, endtime=00:41
+[29-Jun-2024 21:16:20 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:20 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:20 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:20 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:20 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:21 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:21 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:21 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:16:21 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=ON, devicemode=MANUAL1, starttime=01:46, endtime=03:46
+[29-Jun-2024 21:23:54 America/Boise] Received data: username=mhskushwah, devicename=renault block, devicestatus=OFF, devicemode=MANUAL1, starttime=15:53, endtime=03:53
+[29-Jun-2024 21:24:25 America/Boise] Received data: username=mhskushwah, devicename=vsb block, devicestatus=ON, devicemode=AUTO2, starttime=, endtime=
+[29-Jun-2024 21:26:47 America/Boise] Received data: username=mhskushwah, devicename=newton block, devicestatus=ON, devicemode=AUTO3, starttime=, endtime=
+[29-Jun-2024 21:28:02 America/Boise] Received data: username=mhskushwah, devicename=newton block, devicestatus=ON, devicemode=MANUAL3, starttime=, endtime=
+[29-Jun-2024 21:30:11 America/Boise] Received data: username=mhskushwah, devicename=newton block, devicenumber=, devicestatus=ON, devicemode=AUTO3, starttime=, endtime=
+[29-Jun-2024 21:30:43 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=ON, devicemode=MANUAL4, starttime=, endtime=
+[29-Jun-2024 21:31:22 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268546099, devicestatus=ON, devicemode=AUTO9, starttime=, endtime=
+[29-Jun-2024 22:31:35 America/Boise] Received data: username=mhskushwah, project=, device=, devicename=, devicenumber=, devicestatus=, devicemode=, starttime=, endtime=
+[29-Jun-2024 22:45:56 America/Boise] Received data: username=mhskushwah, project=, device=, devicename=, devicenumber=, devicestatus=, devicemode=, starttime=, endtime=
+[29-Jun-2024 22:46:24 America/Boise] Received data: username=mhskushwah, project=, device=, devicename=, devicenumber=, devicestatus=, devicemode=, starttime=, endtime=
+[29-Jun-2024 23:24:03 America/Boise] Received data: username=mhskushwah, project=, device=, devicename=, devicenumber=, devicestatus=, devicemode=, starttime=12:53 AM, endtime=4:53 AM
+[29-Jun-2024 23:48:29 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=0:18, endtime=2:18
+[29-Jun-2024 23:48:46 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=10:18, endtime=2:18
+[29-Jun-2024 23:56:22 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=11:26, endtime=1:26
+[29-Jun-2024 23:57:50 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=0:27, endtime=1:26
+[29-Jun-2024 23:58:22 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=0:27, endtime=14:28
+[30-Jun-2024 00:01:21 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=, devicemode=, starttime=2:31, endtime=4:31
+[30-Jun-2024 00:13:06 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=2:42 AM, endtime=7:43 PM
+[30-Jun-2024 00:28:33 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=2:58, endtime=15:58
+[30-Jun-2024 00:31:04 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=2:58, endtime=15:58
+[30-Jun-2024 00:32:00 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=2:58, endtime=15:58
+[30-Jun-2024 00:32:22 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:2, endtime=14:2
+[30-Jun-2024 00:34:23 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:2, endtime=14:2
+[30-Jun-2024 00:36:49 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:2, endtime=14:2
+[30-Jun-2024 00:37:06 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:41:01 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:41:48 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:42:15 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:43:38 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:44:42 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=13:7, endtime=14:7
+[30-Jun-2024 00:46:07 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=13:16, endtime=14:16
+[30-Jun-2024 00:46:31 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=22:16, endtime=4:16
+[30-Jun-2024 00:49:41 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON, devicemode=AUTO2, starttime=15:19, endtime=17:19
+[30-Jun-2024 03:20:28 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=10:50, endtime=4:16
+[30-Jun-2024 03:42:04 America/Boise] Received data: username=mhskushwah, devicename=, devicenumber=, devicestatus=ON, devicemode=AUTO1, starttime=15:11, endtime=20:11
+[06-Jul-2024 23:09:42 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=0:39, endtime=4:39
+[10-Jul-2024 21:34:37 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=AUTO1, starttime=3:4, endtime=5:4
+[10-Jul-2024 21:37:07 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=2:7, endtime=4:39
+[10-Jul-2024 21:38:51 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON, devicemode=AUTO4, starttime=3:8, endtime=6:8
+[10-Jul-2024 21:46:17 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=01:16:00, endtime=04:39:00
+[10-Jul-2024 21:46:31 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=01:16:00, endtime=04:39:00
+[10-Jul-2024 21:46:34 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=01:16:00, endtime=04:39:00
+[10-Jul-2024 21:46:42 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=ON, devicemode=AUTO3, starttime=, endtime=
+[10-Jul-2024 21:47:01 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON, devicemode=AUTO4, starttime=, endtime=
+[10-Jul-2024 21:47:21 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON, devicemode=AUTO4, starttime=02:17:00, endtime=04:17:00
+[10-Jul-2024 21:55:50 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=03:25:00, endtime=04:39:00
+[10-Jul-2024 21:55:57 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=03:25:00, endtime=04:39:00
+[10-Jul-2024 22:05:03 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=03:34:00, endtime=04:39:00
+[10-Jul-2024 22:05:06 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=03:34:00, endtime=04:39:00
+[10-Jul-2024 22:05:38 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF, devicemode=MANUAL1, starttime=03:35:00, endtime=20:35:00
+[10-Jul-2024 22:09:33 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=15:19:00, endtime=17:19:00
+[10-Jul-2024 22:09:55 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=03:39:00, endtime=06:39:00
+[10-Jul-2024 22:10:46 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=11:40:00, endtime=00:40:00
+[10-Jul-2024 22:11:05 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=11:40:00, endtime=00:40:00
+[10-Jul-2024 22:30:51 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=11:40:00, endtime=00:40:00
+[10-Jul-2024 22:34:59 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=09:04:00, endtime=16:04:00
+[10-Jul-2024 22:35:45 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=MANUAL1, starttime=15:05:00, endtime=20:05:00
+[10-Jul-2024 22:36:51 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=10:06:00, endtime=07:06:00
+[10-Jul-2024 22:40:59 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON, devicemode=AUTO1, starttime=15:05:00, endtime=20:05:00
+[11-Jul-2024 03:27:14 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=15:57:00, endtime=17:57:00
+[11-Jul-2024 04:36:21 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 04:50:10 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=15:57:00, endtime=17:57:00
+[11-Jul-2024 04:50:14 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=15:57:00, endtime=17:57:00
+[11-Jul-2024 04:50:15 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=AUTO4, starttime=15:57:00, endtime=17:57:00
+[11-Jul-2024 04:50:17 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=15:57:00, endtime=17:57:00
+[11-Jul-2024 04:50:22 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=ON3, devicemode=MANUAL3, starttime=, endtime=
+[11-Jul-2024 04:50:22 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=OFF3, devicemode=MANUAL3, starttime=, endtime=
+[11-Jul-2024 04:50:25 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=OFF3, devicemode=AUTO3, starttime=, endtime=
+[11-Jul-2024 04:50:27 America/Boise] Received data: username=mhskushwah, devicename=MESS, devicenumber=, devicestatus=OFF3, devicemode=MANUAL3, starttime=, endtime=
+[11-Jul-2024 05:10:55 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=15:05:00, endtime=20:05:00
+[11-Jul-2024 05:14:58 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=01:44:00, endtime=04:44:00
+[11-Jul-2024 05:15:42 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=03:45:00, endtime=05:45:00
+[11-Jul-2024 05:18:18 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=AUTO4, starttime=03:45:00, endtime=05:45:00
+[11-Jul-2024 05:18:19 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=03:45:00, endtime=05:45:00
+[11-Jul-2024 05:18:44 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=03:45:00, endtime=05:45:00
+[11-Jul-2024 05:18:46 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=03:45:00, endtime=05:45:00
+[11-Jul-2024 05:21:17 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[11-Jul-2024 05:21:36 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=04:51:00, endtime=06:51:00
+[11-Jul-2024 05:26:10 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 05:26:15 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 05:26:45 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 05:31:02 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 06:10:37 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 06:10:37 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=15:06:00, endtime=18:06:00
+[11-Jul-2024 06:10:41 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=17:40:00, endtime=18:06:00
+[11-Jul-2024 06:10:41 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=17:40:00, endtime=18:06:00
+[11-Jul-2024 06:10:55 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=04:51:00, endtime=06:51:00
+[11-Jul-2024 06:10:55 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=04:51:00, endtime=06:51:00
+[11-Jul-2024 06:11:04 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=17:40:00, endtime=18:06:00
+[11-Jul-2024 06:11:04 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=17:40:00, endtime=18:06:00
+[11-Jul-2024 06:14:45 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=04:51:00, endtime=06:51:00
+[11-Jul-2024 06:14:48 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=17:41:00, endtime=18:06:00
+[11-Jul-2024 06:14:56 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=17:41:00, endtime=18:06:00
+[11-Jul-2024 06:15:07 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:15:34 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:15:40 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:17:05 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:17:07 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:17:15 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 06:17:15 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 20:59:32 America/Boise] Received data: username=mhskushwah, devicename=Unknown Device, devicenumber=, devicestatus=ON2, devicemode=AUTO2, starttime=, endtime=
+[11-Jul-2024 21:05:07 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:05:14 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:09:53 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:09:59 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:28:39 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:28:40 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:28:54 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:28:55 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:31:51 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:31:57 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:33:21 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:33:30 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:34:38 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:34:43 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:34:58 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:36:09 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:36:10 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 21:37:56 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=, endtime=
+[11-Jul-2024 21:39:52 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=00:00:00, endtime=00:00:00
+[11-Jul-2024 21:40:02 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 21:43:39 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 21:45:53 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 21:46:01 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:07:20 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:08:44 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:10:00 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:10:34 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:11:45 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:13:28 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:14:31 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:20:01 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 22:20:02 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 22:20:25 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 22:20:26 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=OFF5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 22:26:16 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:26:44 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:26:45 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:26:47 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:26:57 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 22:27:00 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:23:24 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:23:49 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:23:50 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:24:26 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:24:27 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:24:27 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:24:28 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:25:29 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:33:59 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:34:00 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=03:09:00, endtime=05:09:00
+[11-Jul-2024 23:50:21 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:51:40 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:52:40 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:52:53 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:52:54 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:52:55 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:52:56 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[11-Jul-2024 23:53:21 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=MANUAL5, starttime=16:45:00, endtime=16:45:00
+[11-Jul-2024 23:53:22 America/Boise] Received data: username=mhskushwah, devicename=office, devicenumber=6268107784, devicestatus=ON5, devicemode=AUTO5, starttime=16:45:00, endtime=16:45:00
+[12-Jul-2024 04:07:25 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 04:07:28 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:55 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:56 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:57 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:58 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:58 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:58 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:59 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:01:59 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:02 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:03 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:29 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:30 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:31 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:33 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 08:02:48 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 11:12:00 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=11:40:00, endtime=00:40:00
+[12-Jul-2024 11:12:20 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=11:40:00, endtime=00:40:00
+[12-Jul-2024 11:12:51 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=10:43:00, endtime=10:44:00
+[12-Jul-2024 11:12:59 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=10:43:00, endtime=10:44:00
+[12-Jul-2024 11:13:54 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=22:44:00, endtime=22:45:00
+[12-Jul-2024 11:14:47 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=22:44:00, endtime=22:45:00
+[12-Jul-2024 11:15:15 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=22:44:00, endtime=22:45:00
+[12-Jul-2024 11:15:32 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=22:46:00, endtime=22:47:00
+[12-Jul-2024 11:16:36 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=AUTO4, starttime=04:51:00, endtime=06:51:00
+[12-Jul-2024 11:16:42 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=04:51:00, endtime=06:51:00
+[12-Jul-2024 11:16:45 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=04:51:00, endtime=06:51:00
+[12-Jul-2024 11:16:48 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=AUTO4, starttime=04:51:00, endtime=06:51:00
+[12-Jul-2024 11:16:53 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=ON4, devicemode=MANUAL4, starttime=04:51:00, endtime=06:51:00
+[12-Jul-2024 11:17:09 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=22:47:00, endtime=06:51:00
+[12-Jul-2024 11:17:30 America/Boise] Received data: username=mhskushwah, devicename=ROOM, devicenumber=9301777288, devicestatus=OFF4, devicemode=MANUAL4, starttime=22:48:00, endtime=22:49:00
+[12-Jul-2024 11:18:10 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 11:18:13 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 11:18:14 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=11:21:00, endtime=11:22:00
+[12-Jul-2024 11:18:35 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=22:49:00, endtime=22:50:00
+[12-Jul-2024 11:20:50 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=22:51:00, endtime=22:52:00
+[12-Jul-2024 11:24:32 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=MANUAL6, starttime=22:56:00, endtime=22:57:00
+[12-Jul-2024 11:27:24 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=22:56:00, endtime=22:57:00
+[12-Jul-2024 11:27:25 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=22:56:00, endtime=22:57:00
+[12-Jul-2024 11:27:46 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=22:58:00, endtime=22:57:00
+[12-Jul-2024 11:27:53 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=22:58:00, endtime=22:59:00
+[12-Jul-2024 11:28:57 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=22:58:00, endtime=22:59:00
+[12-Jul-2024 11:29:58 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=ON6, devicemode=AUTO6, starttime=22:58:00, endtime=22:59:00
+[12-Jul-2024 11:30:05 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=22:58:00, endtime=22:59:00
+[12-Jul-2024 11:30:21 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=23:01:00, endtime=23:02:00
+[12-Jul-2024 11:31:57 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=23:01:00, endtime=23:02:00
+[12-Jul-2024 11:32:57 America/Boise] Received data: username=mhskushwah, devicename=rss, devicenumber=6268107784, devicestatus=OFF6, devicemode=AUTO6, starttime=23:01:00, endtime=23:02:00
+[12-Jul-2024 11:34:12 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=ON1, devicemode=MANUAL1, starttime=, endtime=
+[12-Jul-2024 11:34:29 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=MANUAL1, starttime=, endtime=
+[12-Jul-2024 11:34:34 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=, endtime=
+[12-Jul-2024 11:34:40 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=MANUAL1, starttime=, endtime=
+[12-Jul-2024 11:34:46 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=, endtime=
+[12-Jul-2024 11:35:13 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=23:06:00, endtime=23:07:00
+[12-Jul-2024 11:36:55 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=23:06:00, endtime=23:07:00
+[12-Jul-2024 11:37:55 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=23:06:00, endtime=23:07:00
+[13-Jul-2024 05:19:50 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=MANUAL2, starttime=22:51:00, endtime=22:52:00
+[13-Jul-2024 05:19:54 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=22:51:00, endtime=22:52:00
+[13-Jul-2024 05:19:57 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=22:51:00, endtime=22:52:00
+[13-Jul-2024 05:20:00 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=MANUAL2, starttime=22:51:00, endtime=22:52:00
+[13-Jul-2024 05:20:03 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=22:51:00, endtime=22:52:00
+[13-Jul-2024 05:20:36 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=16:51:00, endtime=16:52:00
+[13-Jul-2024 05:21:46 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=16:51:00, endtime=16:52:00
+[13-Jul-2024 05:22:46 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[13-Jul-2024 05:22:47 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=16:51:00, endtime=16:52:00
+[15-Jul-2024 03:49:53 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=ON1, devicemode=AUTO1, starttime=23:06:00, endtime=23:07:00
+[15-Jul-2024 03:50:05 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=23:06:00, endtime=23:07:00
+[15-Jul-2024 03:50:32 America/Boise] Received data: username=shagun, devicename=motor, devicenumber=8839608021, devicestatus=OFF1, devicemode=AUTO1, starttime=15:21:00, endtime=15:22:00
+[28-Jul-2024 09:08:35 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[28-Jul-2024 09:08:38 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[02-Aug-2024 08:01:38 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=ON1, devicemode=MANUAL1, starttime=, endtime=
+[02-Aug-2024 08:02:00 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=MANUAL1, starttime=, endtime=
+[02-Aug-2024 08:02:08 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=AUTO1, starttime=, endtime=
+[02-Aug-2024 08:02:14 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=MANUAL1, starttime=, endtime=
+[02-Aug-2024 08:02:19 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=AUTO1, starttime=, endtime=
+[02-Aug-2024 08:02:42 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=AUTO1, starttime=19:33:00, endtime=19:34:00
+[02-Aug-2024 08:03:02 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=AUTO1, starttime=19:33:00, endtime=19:34:00
+[02-Aug-2024 08:04:02 America/Boise] Received data: username=sona, devicename=watertank1, devicenumber=6265570185, devicestatus=OFF1, devicemode=AUTO1, starttime=19:33:00, endtime=19:34:00
+[06-Aug-2024 05:29:17 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=ON2, devicemode=AUTO2, starttime=16:51:00, endtime=16:52:00
+[06-Aug-2024 05:29:26 America/Boise] Received data: username=mhskushwah, devicename=House, devicenumber=9301777288, devicestatus=OFF2, devicemode=AUTO2, starttime=16:51:00, endtime=16:52:00
+[26-Aug-2024 11:00:12 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[26-Aug-2024 11:00:18 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:52:00, endtime=04:51:00
+[26-Aug-2024 11:00:18 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[28-Aug-2024 08:32:21 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=ON1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[28-Aug-2024 08:32:21 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[28-Aug-2024 08:32:22 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:52:00, endtime=04:51:00
+[28-Aug-2024 08:32:23 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=AUTO1, starttime=16:52:00, endtime=04:51:00
+[28-Aug-2024 08:32:43 America/Boise] Received data: username=mhskushwah, devicename=aditya, devicenumber=7225816119, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:52:00, endtime=04:51:00
+[30-Aug-2024 10:22:07 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=ON1, devicemode=MANUAL1, starttime=, endtime=
+[30-Aug-2024 10:22:32 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=OFF1, devicemode=MANUAL1, starttime=, endtime=
+[30-Aug-2024 10:23:21 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=OFF1, devicemode=MANUAL1, starttime=21:54:00, endtime=21:55:00
+[01-Sep-2024 04:27:40 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=ON1, devicemode=MANUAL1, starttime=21:54:00, endtime=21:55:00
+[01-Sep-2024 04:27:43 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=OFF1, devicemode=MANUAL1, starttime=21:54:00, endtime=21:55:00
+[01-Sep-2024 04:27:44 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=ON1, devicemode=MANUAL1, starttime=21:54:00, endtime=21:55:00
+[01-Sep-2024 04:27:54 America/Boise] Received data: username=yogeshjain123, devicename=Home Water Tank , devicenumber=7477227500, devicestatus=OFF1, devicemode=MANUAL1, starttime=21:54:00, endtime=21:55:00
+[01-Sep-2024 04:31:19 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=ON2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:31:33 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=ON2, devicemode=AUTO2, starttime=, endtime=
+[01-Sep-2024 04:31:37 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=ON2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:31:49 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=OFF2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:31:59 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=ON2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:32:55 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=OFF2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:33:10 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=ON2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:33:44 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation, devicenumber=8982888310, devicestatus=OFF2, devicemode=MANUAL2, starttime=, endtime=
+[01-Sep-2024 04:52:55 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=8982888310, devicestatus=ON1, devicemode=MANUAL1, starttime=, endtime=
+[01-Sep-2024 04:55:31 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=00:00:00, endtime=00:00:00
+[01-Sep-2024 04:56:49 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:00:20 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=ON1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:04:34 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:04:37 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=ON1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:05:20 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:12:01 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=ON1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:15:16 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:15:29 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=ON1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:15:38 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:28:00, endtime=16:29:00
+[01-Sep-2024 05:16:17 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:47:00, endtime=16:48:00
+[03-Sep-2024 10:50:51 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:47:00, endtime=16:48:00
+[03-Sep-2024 10:50:51 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=AUTO1, starttime=16:47:00, endtime=16:48:00
+[03-Sep-2024 10:51:00 America/Boise] Received data: username=yogeshjain123, devicename=Starter Automation , devicenumber=+918982888310, devicestatus=OFF1, devicemode=MANUAL1, starttime=16:47:00, endtime=16:48:00

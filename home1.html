@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>RSSmartHut</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Smart Home Automation by RSSmartHut">
+  <meta name="author" content="RSSmartHut Team">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.png" type="image/png">
+
+  <!-- Bootstrap & Icons -->
+  <link rel="stylesheet" href="plugins/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="plugins/fontawesome/css/all.css">
+  <link rel="stylesheet" href="plugins/icofont/icofont.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      cursor: url('https://cdn-icons-png.flaticon.com/512/25/25694.png'), auto;
+    }
+
+    .navbar {
+      backdrop-filter: blur(10px);
+      background: rgba(0, 0, 0, 0.85);
+      transition: all 0.4s ease;
+    }
+    .navbar-nav .nav-link {
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    .navbar-nav .nav-link:hover {
+      color: #0dcaf0;
+    }
+    .dropdown-menu {
+      background: rgba(0, 0, 0, 0.9);
+      border: none;
+    }
+    .dropdown-menu a {
+      color: #fff;
+    }
+    .dropdown-menu a:hover {
+      background: #0dcaf0;
+      color: #000;
+    }
+
+    .page-banner-area {
+      background: url('images/bg/2-min.jpg') no-repeat center center/cover;
+      height: 400px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+    }
+
+    .banner-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+    }
+
+    .floating-icon {
+      position: absolute;
+      width: 50px;
+      z-index: 999;
+      animation: floatY 6s ease-in-out infinite;
+    }
+    .floating-icon.icon1 { top: 15%; left: 10%; }
+    .floating-icon.icon2 { bottom: 20%; right: 8%; }
+
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    .glass-card {
+      background: rgba(255,255,255,0.08);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px 0 rgba(0,0,0,0.37);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.18);
+      padding: 20px;
+      margin-bottom: 30px;
+    }
+
+    .service-box, .service-box-2 {
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .service-box:hover, .service-box-2:hover {
+      transform: scale(1.05) rotateY(5deg);
+      box-shadow: 0 10px 25px rgba(0, 255, 255, 0.2);
+    }
+
+    footer {
+      background-color: rgba(0, 0, 0, 0.85);
+      padding: 40px 0;
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    .footer-copy {
+      background-color: black;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #0dcaf0;
+      font-size: 2rem;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 10px rgba(0,255,255,0.5);
+    }
+  </style>
+</head>
+<body data-spy="scroll" data-target="#mainNav">
+
+  <!-- Floating Icons -->
+  <img src="images/icon/003-task.png" class="floating-icon icon1" alt="icon1">
+  <img src="images/icon/007-digital-marketing-3.png" class="floating-icon icon2" alt="icon2">
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="RS Logo" class="img-fluid" width="160px">
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+        <span class="navbar-toggler-icon"><i class="fa fa-bars"></i></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">🏠 Home</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="automationMenu" data-toggle="dropdown">
+              <img src="images/automate.png" style="margin-right:5px;">Automation
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="home.html">🏠 Home</a>
+              <a class="dropdown-item" href="building.html">🏢 Building</a>
+              <a class="dropdown-item" href="office.html">🏢 Office</a>
+              <a class="dropdown-item" href="indrusrty.html">🏭 Industry</a>
+              <a class="dropdown-item" href="hotel.html">🏨 Hotel</a>
+              <a class="dropdown-item" href="Hospital.html">🏥 Hospital</a>
+            </div>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="conceptMenu" data-toggle="dropdown">
+              <img src="images/concepts.png" style="margin-right:5px;">Concepts
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="RGBW.html">💡 RGBW Light</a>
+              <a class="dropdown-item" href="water.html">🚱 Water Auto Cut</a>
+              <a class="dropdown-item" href="smart.html">🔐 Smart Security</a>
+              <a class="dropdown-item" href="speech.html">🗣️ Speech Recognition</a>
+              <a class="dropdown-item" href="sensors.html">📡 Sensors</a>
+              <a class="dropdown-item" href="IOT.html">🌐 IOT</a>
+            </div>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="Pricing.html"><img src="images/package.png" style="margin-right:5px;">Package's</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html"><img src="images/cart-1.png" style="margin-right:5px;">Store</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html"><img src="images/about.png">About Us</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="loginMenu" data-toggle="dropdown">
+              <i class="fas fa-user"></i> Login
+            </a>
+            <div class="dropdown-menu">
+              <a class="dropdown-item" href="loginForm.html">👤 User Login</a>
+              <a class="dropdown-item" href="https://www.rssmarthut.com/quixlab-bootstrap-main (3)/quixlab-bootstrap-main/theme">🖱️ User Hub</a>
+              <a class="dropdown-item" href="https://www.rssmarthut.com/employeemonitoring/">👨‍💼 Employee Login</a>
+              <a class="dropdown-item" href="smart.html">💻 Admin Login</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="page-banner-area" id="page-banner">
+    <div class="overlay"></div>
+    <div class="banner-content">
+      <h1 class="text-white">Home Automation</h1>
+      <p class="text-white">By utilizing smart sensors and integrated control systems, home automation offers unparalleled convenience and efficiency.</p>
+    </div>
+  </div>
+  <!-- Smart Home Sections -->
+  <section class="section-padding">
+    <div class="container">
+
+      <!-- Section 1 -->
+      <div class="row glass-card" data-aos="fade-up">
+        <div class="col-md-4 d-flex align-items-center">
+          <img src="./images/homeautomation1..jpg" class="img-fluid rounded" alt="Home Automation">
+        </div>
+        <div class="col-md-8">
+          <h4 class="mb-3">Smart Home Automation Solutions</h4>
+          <p>Transform your home into a smart living space with our home automation solutions.
+            From lighting and climate control to security and entertainment, our products offer seamless integration
+            and intuitive control for a more convenient and efficient lifestyle.</p>
+          <p>With our smart home systems, you can remotely monitor and manage your home
+            environment using your smartphone or voice commands. Whether you're at home or away, stay connected and
+            in control of your home's various systems with ease.</p>
+        </div>
+      </div>
+
+      <!-- Section 2 -->
+      <div class="row mt-4 glass-card" data-aos="fade-left">
+        <div class="col-md-8">
+          <h4 class="mb-3">Integrated Home Automation Solutions</h4>
+          <p>Experience the convenience of integrated home automation with our comprehensive
+            solutions. Our products seamlessly connect different devices and systems in your home, allowing for
+            centralized control and automation of various tasks.</p>
+          <p>From automating routine tasks to creating personalized scenes for different
+            occasions, our integrated home automation solutions simplify your life and enhance your comfort and
+            security.</p>
+        </div>
+        <div class="col-md-4 d-flex align-items-center">
+          <img src="./images/homeautomation2.jpg" class="img-fluid rounded" alt="Home Automation">
+        </div>
+      </div>
+
+      <!-- Section 3 -->
+      <div class="row mt-4 glass-card" data-aos="fade-up">
+        <div class="col-md-4 d-flex align-items-center">
+          <img src="./images/homeautomation3.jpg" class="img-fluid rounded" alt="Home Automation">
+        </div>
+        <div class="col-md-8">
+          <h4 class="mb-3">Efficient and Sustainable Home Automation</h4>
+          <p>Optimize energy usage and reduce environmental impact with our efficient and
+            sustainable home automation solutions. Our products are designed to maximize energy efficiency and
+            promote sustainable living without compromising on comfort and convenience.</p>
+          <p>By integrating smart technologies into your home, you can minimize energy waste,
+            lower utility bills, and contribute to a greener future.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE BLOCK2 START -->
+  <section id="service-2" class="section-padding pb-5">
+    <div class="container">
+      <div class="row">
+
+        <!-- Service 1 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up">
+          <div class="service-box-2">
+            <span>01</span>
+            <h4>Convenience</h4>
+            <p>Home automation systems streamline daily tasks by automating lighting,
+              heating, and security, making it easier to manage your home from anywhere.</p>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-box-2">
+            <span>02</span>
+            <h4>Energy Efficiency</h4>
+            <p>Smart thermostats, lighting controls, and monitoring systems reduce waste and lower utility bills while minimizing environmental impact.</p>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-box-2">
+            <span>03</span>
+            <h4>Security</h4>
+            <p>Smart locks, cameras, and motion sensors offer real-time monitoring and alerts for increased safety of your home and loved ones.</p>
+          </div>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-box-2">
+            <span>04</span>
+            <h4>Speech Recognition</h4>
+            <p>Advanced voice control allows hands-free operation of your smart devices, enhancing accessibility and comfort.</p>
+          </div>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-box-2">
+            <span>05</span>
+            <h4>Virtual Assistants</h4>
+            <p>Integrate with Alexa, Google Assistant, or Siri for seamless interaction and expanded smart device control.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Product Feature Grid -->
+  <section id="service-head" class="service-style-two">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h4 class="section-title">Home Automate Product's Are</h4>
+          <p>We’re full service which means we’ve got you covered on design & content right through to digital. You’ll form a lasting relationship with us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="service" class="section-padding">
+    <div class="container">
+      <div class="row">
+
+        <!-- Product 1 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in">
+          <div class="service-box text-center">
+            <img src="images/icon/007-digital-marketing-3.png" class="img-fluid mb-3" alt="RGBW Light">
+            <h4>RGBW Light</h4>
+            <p>Illuminate large spaces, attract users, promote products with RGBW lighting.</p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="100">
+          <div class="service-box text-center">
+            <img src="images/icon/008-digital-marketing-2.png" class="img-fluid mb-3" alt="Water Auto Cut">
+            <h4>Water Autocut</h4>
+            <p>Prevent water wastage, automate cutoff, ensure efficient usage seamlessly.</p>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="200">
+          <div class="service-box text-center">
+            <img src="images/icon/003-task.png" class="img-fluid mb-3" alt="Smart Security">
+            <h4>Smart Security System</h4>
+            <p>Enhance safety, monitor remotely, deter threats, ensure peace of mind.</p>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="300">
+          <div class="service-box text-center">
+            <img src="images/icon/010-digital-marketing.png" class="img-fluid mb-3" alt="Speech Recognition">
+            <h4>Speech Recognition</h4>
+            <p>Voice recognition technology understands and responds to spoken commands accurately.</p>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="400">
+          <div class="service-box text-center">
+            <img src="images/icon/006-analytics.png" class="img-fluid mb-3" alt="Sensors">
+            <h4>Sensors</h4>
+            <p>Detect environmental changes, trigger actions, enable automation, enhance efficiency.</p>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="col-lg-4 col-sm-6 mb-4" data-aos="zoom-in" data-aos-delay="500">
+          <div class="service-box text-center">
+            <img src="images/icon/004-hiring.png" class="img-fluid mb-3" alt="IOT">
+            <h4>IOT</h4>
+            <p>Interconnected devices communicate, collect data, and perform tasks autonomously.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="footer" class="section-padding">
+    <div class="container">
+      <div class="row justify-content-between">
+        <div class="col-lg-4">
+          <h4>We care about you to grow your business rapidly</h4>
+          <p>We offer cutting-edge IoT and automation solutions to help your business grow rapidly. Our smart automation products enhance efficiency, reduce costs, and provide seamless control.</p>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h5>About</h5>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="index.html">Team</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-4 col-6">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#">How it Works</a></li>
+            <li><a href="#">Career</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="#">Report Bug</a></li>
+            <li><a href="#">License</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5>Our Location</h5>
+          <p><strong>Mail:</strong> Contact@rssmarthut.com</p>
+          <p><strong>Phone:</strong> +91-62655-70185</p>
+          <p><strong>Head Office:</strong> Hanuman Bagiya, Kala Saiyad, Taraganj, Lashkar, Gwalior, Madhya Pradesh, 474001</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="footer-copy">
+    &copy; 2024, Designed & Developed by <a href="https://rssmarthut.com/index.html#home" class="text-white">RSSmartHut</a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="plugins/jquery/jquery.min.js"></script>
+  <script src="plugins/bootstrap/bootstrap.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1200,
+      once: true
+    });
+  </script>
+</body>
+</html>

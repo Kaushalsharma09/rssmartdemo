@@ -1,0 +1,121 @@
+[28-Jun-2024 00:43:37 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:37 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:37 America/Boise] PHP Fatal error:  require(): Failed opening required 'connection.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:42 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:42 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:42 America/Boise] PHP Fatal error:  require(): Failed opening required 'connection.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:52 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:52 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:43:52 America/Boise] PHP Fatal error:  require(): Failed opening required 'connection.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Fatal error:  require(): Failed opening required 'connection.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Warning:  require(connection.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 00:44:53 America/Boise] PHP Fatal error:  require(): Failed opening required 'connection.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/login.php on line 3
+[28-Jun-2024 22:45:41 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:50) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 60
+[28-Jun-2024 22:45:51 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[29-Jun-2024 00:10:10 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:13 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:13 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:14 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:18 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:33 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:49 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:10:57 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[29-Jun-2024 00:35:40 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:50) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 60
+[29-Jun-2024 05:25:51 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:50) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 60
+[29-Jun-2024 05:26:05 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 04:35:46 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:50) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 60
+[30-Jun-2024 05:46:04 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 05:46:07 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 05:46:14 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 05:46:19 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 06:17:51 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 06:48:26 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:48:32 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:49:14 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:49:30 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:55:44 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:55:46 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php:25
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/view_students.php on line 25
+[30-Jun-2024 06:58:29 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:53) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 63
+[30-Jun-2024 07:05:06 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 10:36:20 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php:22
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 22
+[30-Jun-2024 10:37:13 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php:22
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 22
+[30-Jun-2024 10:39:12 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php:27
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 27
+[30-Jun-2024 10:41:03 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php:27
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 27
+[30-Jun-2024 10:43:35 America/Boise] PHP Fatal error:  Uncaught Error: Call to a member function bind_param() on bool in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php:46
+Stack trace:
+#0 {main}
+  thrown in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 46
+[30-Jun-2024 10:45:01 America/Boise] PHP Warning:  mysqli_stmt::bind_param(): Number of elements in type definition string doesn't match number of bind variables in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 41
+[30-Jun-2024 10:45:16 America/Boise] PHP Warning:  mysqli_stmt::bind_param(): Number of elements in type definition string doesn't match number of bind variables in /home4/mrspdeve/public_html/rssmarthut/consultant/createstudent.php on line 41
+[30-Jun-2024 12:02:13 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:19 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:24 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:29 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:34 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:39 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:02:43 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:24:30 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php:55) in /home4/mrspdeve/public_html/rssmarthut/consultant/edit_student.php on line 65
+[30-Jun-2024 12:48:06 America/Boise] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php:26) in /home4/mrspdeve/public_html/rssmarthut/consultant/delete_student.php on line 36
+[30-Jun-2024 12:58:14 America/Boise] PHP Warning:  require(PHPExcel.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/export_excel.php on line 3
+[30-Jun-2024 12:58:14 America/Boise] PHP Warning:  require(PHPExcel.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/export_excel.php on line 3
+[30-Jun-2024 12:58:14 America/Boise] PHP Fatal error:  require(): Failed opening required 'PHPExcel.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/export_excel.php on line 3
+[30-Jun-2024 12:58:21 America/Boise] PHP Warning:  require(fpdf.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/export_pdf.php on line 3
+[30-Jun-2024 12:58:21 America/Boise] PHP Warning:  require(fpdf.php): failed to open stream: No such file or directory in /home4/mrspdeve/public_html/rssmarthut/consultant/export_pdf.php on line 3
+[30-Jun-2024 12:58:21 America/Boise] PHP Fatal error:  require(): Failed opening required 'fpdf.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home4/mrspdeve/public_html/rssmarthut/consultant/export_pdf.php on line 3

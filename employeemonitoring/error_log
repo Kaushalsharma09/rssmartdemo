@@ -1,0 +1,2 @@
+[05-Apr-2025 01:45:42 America/Boise] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home4/mrspdeve/public_html/rssmarthut/employeemonitoring/index.php on line 11
+[05-Apr-2025 01:45:52 America/Boise] PHP Warning:  mysqli_fetch_assoc() expects parameter 1 to be mysqli_result, bool given in /home4/mrspdeve/public_html/rssmarthut/employeemonitoring/index.php on line 11
